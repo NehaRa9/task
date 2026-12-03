@@ -1,0 +1,2593 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082f49">
+
+<title>Inspire Physics | Practical Science Equipment</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root {
+  --primary:#0877bf;
+  --primary-dark:#075c96;
+  --navy:#082f49;
+  --dark:#061f32;
+  --text:#18384d;
+  --muted:#74899a;
+  --light:#f3f8fc;
+  --border:#e2ebf1;
+  --white:#fff;
+  --shadow:0 18px 50px rgba(8,47,73,.09);
+  --radius:18px;
+  --container:1200px;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:130px;
+}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+body,button,input,textarea {
+  font-family:'DM Sans',sans-serif;
+}
+
+h1,h2,h3,h4 {
+  font-family:'Manrope',sans-serif;
+  line-height:1.22;
+}
+
+img {
+  max-width:100%;
+  display:block;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+.container {
+  width:min(var(--container),92%);
+  margin:auto;
+}
+
+.section {
+  padding:90px 0;
+}
+
+.section-light {
+  background:var(--light);
+}
+
+.eyebrow {
+  display:inline-block;
+  color:var(--primary);
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-weight:800;
+  margin-bottom:14px;
+}
+
+.section-title {
+  font-size:clamp(28px,3vw,40px);
+  letter-spacing:-1.2px;
+  color:var(--navy);
+}
+
+.section-description {
+  max-width:570px;
+  color:var(--muted);
+  margin-top:12px;
+  font-size:15px;
+}
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:25px;
+  margin-bottom:40px;
+}
+
+.section-heading.center {
+  justify-content:center;
+  text-align:center;
+}
+
+.section-heading.center .section-description {
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:9px;
+  padding:14px 23px;
+  border:1px solid var(--primary);
+  border-radius:9px;
+  background:var(--primary);
+  color:white;
+  font-weight:700;
+  font-size:13px;
+  transition:.25s;
+}
+
+.btn:hover {
+  background:var(--primary-dark);
+  border-color:var(--primary-dark);
+  transform:translateY(-2px);
+}
+
+.btn-outline {
+  background:transparent;
+  color:var(--primary);
+}
+
+.btn-outline:hover {
+  color:white;
+}
+
+.text-link {
+  color:var(--primary);
+  font-size:13px;
+  font-weight:800;
+  white-space:nowrap;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background:var(--dark);
+  color:#d8e9f4;
+  font-size:12px;
+  padding:9px 0;
+}
+
+.topbar-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+/* HEADER */
+
+.site-header {
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid var(--border);
+}
+
+.header-main {
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.logo img {
+  width:175px;
+  height:auto;
+}
+
+.search-box {
+  flex:1;
+  max-width:430px;
+  display:flex;
+  align-items:center;
+  background:var(--light);
+  border:1px solid var(--border);
+  border-radius:50px;
+  padding:5px 7px 5px 18px;
+}
+
+.search-box input {
+  flex:1;
+  width:100%;
+  min-width:0;
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:9px 0;
+  font-size:13px;
+}
+
+.search-box button {
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  border:0;
+  background:var(--primary);
+  color:white;
+  font-size:18px;
+}
+
+.header-actions {
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+
+.header-actions a {
+  font-size:13px;
+  font-weight:700;
+}
+
+.header-actions a:hover {
+  color:var(--primary);
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--light);
+  border:0;
+  border-radius:8px;
+  padding:10px 13px;
+  font-size:21px;
+}
+
+.navbar {
+  border-top:1px solid var(--border);
+}
+
+.nav-inner {
+  display:flex;
+  justify-content:center;
+}
+
+.nav-links {
+  list-style:none;
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+.nav-links a {
+  display:block;
+  padding:13px 11px;
+  font-size:12px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.nav-links a:hover {
+  color:var(--primary);
+}
+
+/* HERO */
+
+.hero {
+  padding:75px 0;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(115,190,230,.22),transparent 32%),
+    linear-gradient(115deg,#eff7fc,#fff);
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:65px;
+  align-items:center;
+}
+
+.hero h1 {
+  font-size:clamp(40px,5vw,63px);
+  letter-spacing:-2.5px;
+  color:var(--navy);
+  line-height:1.08;
+  max-width:650px;
+}
+
+.hero h1 span {
+  color:var(--primary);
+}
+
+.hero-copy>p {
+  color:var(--muted);
+  font-size:16px;
+  max-width:510px;
+  margin:22px 0 29px;
+  line-height:1.9;
+}
+
+.hero-buttons {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+.hero-points {
+  display:flex;
+  gap:23px;
+  flex-wrap:wrap;
+  margin-top:30px;
+  color:var(--text);
+  font-size:12px;
+  font-weight:700;
+}
+
+.hero-points span:before {
+  content:"✓";
+  color:var(--primary);
+  margin-right:7px;
+  font-weight:900;
+}
+
+.hero-visual {
+  position:relative;
+  min-height:430px;
+  display:grid;
+  place-items:center;
+}
+
+.hero-image {
+  width:100%;
+  height:410px;
+  max-width:480px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:26px;
+  padding:25px;
+  box-shadow:var(--shadow);
+}
+
+.hero-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.hero-floating {
+  position:absolute;
+  bottom:22px;
+  left:-25px;
+  background:white;
+  padding:17px 21px;
+  border-radius:13px;
+  box-shadow:var(--shadow);
+  font-weight:800;
+  font-size:13px;
+}
+
+.hero-floating small {
+  display:block;
+  color:var(--primary);
+  font-size:11px;
+  font-weight:600;
+}
+
+/* TRUST */
+
+.trust-strip {
+  border-bottom:1px solid var(--border);
+  padding:30px 0;
+}
+
+.trust-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.trust-item {
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.trust-icon {
+  height:48px;
+  width:48px;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+  background:#e7f4fc;
+  color:var(--primary);
+  font-size:21px;
+  flex-shrink:0;
+}
+
+.trust-item h4 {
+  font-size:13px;
+}
+
+.trust-item p {
+  font-size:11px;
+  color:var(--muted);
+}
+
+/* PRODUCTS */
+
+.product-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+}
+
+.product-card {
+  border:1px solid var(--border);
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  transition:.3s;
+}
+
+.product-card:hover {
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+}
+
+.product-image {
+  height:235px;
+  position:relative;
+  padding:22px;
+  background:white;
+}
+
+.product-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  transition:.3s;
+}
+
+.product-card:hover .product-image img {
+  transform:scale(1.06);
+}
+
+.product-tag {
+  position:absolute;
+  top:14px;
+  left:14px;
+  background:#e9f5fc;
+  color:var(--primary);
+  font-size:10px;
+  font-weight:800;
+  padding:5px 9px;
+  border-radius:5px;
+  z-index:1;
+}
+
+.product-content {
+  border-top:1px solid var(--border);
+  padding:19px;
+}
+
+.product-content h3 {
+  font-size:14px;
+  min-height:44px;
+}
+
+.product-price {
+  color:var(--primary);
+  font-weight:800;
+  font-size:19px;
+  margin:10px 0 14px;
+}
+
+.product-content .btn {
+  width:100%;
+  padding:10px;
+  font-size:12px;
+}
+
+/* WHY US */
+
+.why-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.why-visual {
+  min-height:410px;
+  border-radius:22px;
+  overflow:hidden;
+  background:#e7f3fa;
+}
+
+.why-visual img {
+  width:100%;
+  height:410px;
+  object-fit:cover;
+}
+
+.why-list {
+  display:grid;
+  gap:23px;
+  margin-top:30px;
+}
+
+.why-item {
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+}
+
+.why-icon {
+  width:43px;
+  height:43px;
+  flex-shrink:0;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  background:#e7f4fc;
+  color:var(--primary);
+  font-size:19px;
+}
+
+.why-item h3 {
+  font-size:15px;
+  margin-bottom:5px;
+}
+
+.why-item p {
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* TOPICS */
+
+.topic-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.topic-card {
+  border:1px solid var(--border);
+  border-radius:15px;
+  overflow:hidden;
+  background:white;
+  transition:.3s;
+}
+
+.topic-card:hover {
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.topic-image {
+  overflow:hidden;
+}
+
+.topic-image img {
+  width:100%;
+  aspect-ratio:16/10;
+  object-fit:cover;
+  transition:.3s;
+}
+
+.topic-card:hover img {
+  transform:scale(1.06);
+}
+
+.topic-content {
+  padding:16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.topic-content h3 {
+  font-size:13px;
+}
+
+.topic-content span {
+  color:var(--primary);
+  font-size:12px;
+  font-weight:800;
+}
+
+/* EXPERIMENTS */
+
+.experiment-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
+}
+
+.experiment-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:17px;
+  overflow:hidden;
+  transition:.3s;
+}
+
+.experiment-card:hover {
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.experiment-card img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.experiment-content {
+  padding:22px;
+}
+
+.experiment-content span {
+  color:var(--primary);
+  font-size:10px;
+  font-weight:800;
+  text-transform:uppercase;
+}
+
+.experiment-content h3 {
+  font-size:17px;
+  margin:9px 0;
+}
+
+.experiment-content p {
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:16px;
+}
+
+/* CURRICULUM */
+
+.curriculum-box {
+  padding:50px 30px;
+  text-align:center;
+  background:linear-gradient(130deg,#eff8fd,#fff);
+  border:1px solid var(--border);
+  border-radius:22px;
+}
+
+.curriculum-box h2 {
+  font-size:31px;
+}
+
+.curriculum-box>p {
+  color:var(--muted);
+  margin:12px 0 30px;
+}
+
+.curriculum-logos {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.curriculum-logos img {
+  width:155px;
+  height:78px;
+  object-fit:contain;
+  padding:14px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+/* SCHOOLS */
+
+.school-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.school-card {
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:30px;
+  background:white;
+  transition:.3s;
+}
+
+.school-card:hover {
+  box-shadow:var(--shadow);
+  transform:translateY(-5px);
+}
+
+.school-card .school-icon {
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  background:#e7f4fc;
+  color:var(--primary);
+  border-radius:14px;
+  font-size:23px;
+  margin-bottom:20px;
+}
+
+.school-card h3 {
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.school-card p {
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:18px;
+}
+
+/* BEST SELLERS */
+
+.best-seller {
+  background:var(--navy);
+  color:white;
+}
+
+.best-seller .section-title {
+  color:white;
+}
+
+.best-seller .section-description {
+  color:#c4d8e6;
+}
+
+.best-seller .product-card {
+  color:var(--text);
+}
+
+/* VIDEOS */
+
+.video-grid {
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:25px;
+}
+
+.video-main {
+  min-height:340px;
+  position:relative;
+  border-radius:18px;
+  overflow:hidden;
+  background:#dceef9;
+}
+
+.video-main img {
+  width:100%;
+  height:100%;
+  min-height:340px;
+  object-fit:cover;
+}
+
+.video-overlay {
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  background:rgba(4,34,54,.25);
+}
+
+.play-button {
+  width:65px;
+  height:65px;
+  border:0;
+  border-radius:50%;
+  background:white;
+  color:var(--primary);
+  font-size:23px;
+  box-shadow:var(--shadow);
+}
+
+.video-side {
+  display:grid;
+  gap:18px;
+}
+
+.video-small {
+  display:grid;
+  grid-template-columns:130px 1fr;
+  gap:15px;
+  align-items:center;
+  padding:13px;
+  border:1px solid var(--border);
+  border-radius:13px;
+}
+
+.video-small img {
+  width:130px;
+  height:95px;
+  object-fit:cover;
+  border-radius:9px;
+}
+
+.video-small h3 {
+  font-size:14px;
+}
+
+.video-small p {
+  color:var(--muted);
+  font-size:11px;
+  margin-top:7px;
+}
+
+/* ORDERING */
+
+.how {
+  background:var(--navy);
+  color:white;
+}
+
+.how .section-title {
+  color:white;
+}
+
+.how .section-description {
+  color:#c5d9e7;
+}
+
+.steps {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.step {
+  border:1px solid rgba(255,255,255,.17);
+  background:rgba(255,255,255,.06);
+  border-radius:17px;
+  padding:30px;
+}
+
+.step-number {
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:white;
+  color:var(--primary);
+  font-weight:800;
+  margin-bottom:22px;
+}
+
+.step h3 {
+  font-size:18px;
+  margin-bottom:12px;
+}
+
+.step p {
+  color:#c6d9e6;
+  font-size:13px;
+}
+
+/* CLASSROOM IMPACT */
+
+.impact-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.impact-card {
+  border-radius:16px;
+  overflow:hidden;
+  border:1px solid var(--border);
+}
+
+.impact-card img {
+  height:230px;
+  width:100%;
+  object-fit:cover;
+}
+
+.impact-card div {
+  padding:20px;
+}
+
+.impact-card h3 {
+  font-size:16px;
+  margin-bottom:7px;
+}
+
+.impact-card p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* REVIEWS */
+
+.review-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.review {
+  padding:27px;
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:white;
+}
+
+.review.featured {
+  background:var(--primary);
+  color:white;
+}
+
+.stars {
+  color:#e9a92b;
+  margin-bottom:15px;
+  letter-spacing:3px;
+}
+
+.review p {
+  font-size:13px;
+  line-height:1.9;
+  margin-bottom:20px;
+}
+
+.review h4 {
+  font-size:14px;
+}
+
+.review small {
+  opacity:.7;
+  font-size:11px;
+}
+
+/* RESOURCES */
+
+.resource-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.resource-card {
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:25px;
+  background:white;
+  transition:.3s;
+}
+
+.resource-card:hover {
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.resource-icon {
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  background:#e7f4fc;
+  color:var(--primary);
+  border-radius:13px;
+  font-size:22px;
+  margin-bottom:19px;
+}
+
+.resource-card h3 {
+  font-size:16px;
+  margin-bottom:9px;
+}
+
+.resource-card p {
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:17px;
+}
+
+/* ARTICLES */
+
+.article-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.article-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:16px;
+  overflow:hidden;
+}
+
+.article-card img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+}
+
+.article-content {
+  padding:21px;
+}
+
+.article-content span {
+  color:var(--primary);
+  font-size:10px;
+  font-weight:800;
+  text-transform:uppercase;
+}
+
+.article-content h3 {
+  font-size:16px;
+  margin:10px 0;
+}
+
+.article-content p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* FAQ */
+
+.faq {
+  max-width:830px;
+  margin:auto;
+}
+
+.faq details {
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:20px 23px;
+  margin-bottom:12px;
+}
+
+.faq summary {
+  list-style:none;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:14px;
+}
+
+.faq summary::-webkit-details-marker {
+  display:none;
+}
+
+.faq summary:after {
+  content:"+";
+  color:var(--primary);
+  font-size:21px;
+}
+
+.faq details[open] summary:after {
+  content:"−";
+}
+
+.faq details p {
+  padding-top:14px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* QUOTE FORM */
+
+.quote-section {
+  background:linear-gradient(120deg,#edf7fc,#fff);
+}
+
+.quote-grid {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:55px;
+  align-items:center;
+}
+
+.quote-info h2 {
+  font-size:38px;
+  letter-spacing:-1px;
+  color:var(--navy);
+}
+
+.quote-info>p {
+  color:var(--muted);
+  font-size:14px;
+  margin:16px 0 25px;
+}
+
+.quote-contact {
+  display:grid;
+  gap:14px;
+  font-size:13px;
+  font-weight:700;
+}
+
+.quote-form {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:32px;
+  box-shadow:var(--shadow);
+}
+
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:17px;
+}
+
+.form-field {
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  margin-bottom:17px;
+}
+
+.form-field.full {
+  grid-column:1/-1;
+}
+
+.form-field label {
+  font-size:12px;
+  font-weight:700;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width:100%;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:12px;
+  outline:none;
+  background:#fbfdff;
+  color:var(--text);
+  font-size:13px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color:var(--primary);
+}
+
+.form-field textarea {
+  resize:vertical;
+  min-height:100px;
+}
+
+.quote-form button {
+  width:100%;
+}
+
+.form-note {
+  font-size:11px;
+  color:var(--muted);
+  margin-top:12px;
+}
+
+/* CTA */
+
+.cta-box {
+  background:linear-gradient(115deg,#073c5d,#0877bf);
+  border-radius:22px;
+  padding:50px;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:25px;
+}
+
+.cta-box h2 {
+  font-size:30px;
+}
+
+.cta-box p {
+  color:#d5eaf7;
+  font-size:14px;
+  margin-top:8px;
+}
+
+.cta-box .btn {
+  background:white;
+  color:var(--primary);
+  border-color:white;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--dark);
+  color:#d5e5ef;
+  padding:65px 0 20px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+  gap:40px;
+  margin-bottom:45px;
+}
+
+.footer-logo {
+  width:170px;
+  filter:brightness(0) invert(1);
+  margin-bottom:20px;
+}
+
+.footer-brand p {
+  font-size:13px;
+  max-width:290px;
+  line-height:1.9;
+}
+
+footer h3 {
+  color:white;
+  font-size:15px;
+  margin-bottom:18px;
+}
+
+footer ul {
+  list-style:none;
+}
+
+footer li {
+  margin-bottom:11px;
+  font-size:12px;
+}
+
+footer a:hover {
+  color:white;
+}
+
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,.16);
+  padding-top:22px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  font-size:11px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px) {
+  .nav-links a {
+    padding:12px 7px;
+    font-size:11px;
+  }
+
+  .product-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .topic-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .trust-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:760px) {
+  .section {
+    padding:65px 0;
+  }
+
+  .header-main {
+    min-height:70px;
+  }
+
+  .logo img {
+    width:145px;
+  }
+
+  .search-box,
+  .header-actions {
+    display:none;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
+
+  .nav-inner {
+    display:none;
+    padding:10px 0;
+  }
+
+  .navbar.open .nav-inner {
+    display:block;
+  }
+
+  .nav-links {
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .nav-links a {
+    padding:11px 5px;
+    font-size:13px;
+  }
+
+  .hero {
+    padding:50px 0;
+  }
+
+  .hero-grid,
+  .why-grid,
+  .quote-grid,
+  .video-grid {
+    grid-template-columns:1fr;
+    gap:35px;
+  }
+
+  .hero h1 {
+    font-size:43px;
+  }
+
+  .hero-visual {
+    min-height:330px;
+  }
+
+  .hero-image {
+    height:320px;
+  }
+
+  .hero-floating {
+    left:0;
+    bottom:0;
+  }
+
+  .experiment-grid,
+  .school-grid,
+  .review-grid,
+  .impact-grid,
+  .resource-grid,
+  .article-grid {
+    grid-template-columns:1fr;
+  }
+
+  .section-heading {
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .why-visual,
+  .why-visual img {
+    min-height:300px;
+    height:300px;
+  }
+
+  .steps {
+    grid-template-columns:1fr;
+  }
+
+  .quote-info h2 {
+    font-size:30px;
+  }
+
+  .cta-box {
+    padding:35px 25px;
+  }
+
+  .cta-box h2 {
+    font-size:25px;
+  }
+}
+
+@media(max-width:480px) {
+  .trust-grid,
+  .product-grid,
+  .topic-grid,
+  .footer-grid,
+  .form-grid {
+    grid-template-columns:1fr;
+  }
+
+  .hero h1 {
+    font-size:36px;
+  }
+
+  .hero-buttons .btn {
+    width:100%;
+  }
+
+  .product-image {
+    height:260px;
+  }
+
+  .curriculum-box {
+    padding:35px 17px;
+  }
+
+  .curriculum-box h2 {
+    font-size:25px;
+  }
+
+  .curriculum-logos img {
+    width:100%;
+  }
+
+  .video-small {
+    grid-template-columns:100px 1fr;
+  }
+
+  .video-small img {
+    width:100px;
+    height:85px;
+  }
+
+  .quote-form {
+    padding:22px;
+  }
+
+  .form-field.full {
+    grid-column:auto;
+  }
+
+  .topbar-inner {
+    justify-content:center;
+    text-align:center;
+  }
+}
+
+
+
+
+/* =================================
+   FRIENDLY & PREMIUM FONT STYLING
+================================= */
+
+:root {
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.1px;
+  color: #344054;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  color: #102a56;
+}
+
+h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+h2 {
+  font-size: clamp(28px, 3.5vw, 42px);
+}
+
+h3 {
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.85;
+  font-weight: 400;
+  color: #596579;
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 650px;
+}
+
+nav, button, input, textarea, select {
+  font-family: var(--font-body);
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+button, .btn {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.card h3 {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+input, textarea, select {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  h1 {
+    font-size: clamp(34px, 9vw, 46px);
+    letter-spacing: -1px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>☎ +44-7380317120</span>
+    <span>✉ info@inspirephysics.com</span>
+    <a href="#resources">Explore our learning resources →</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+
+  <div class="container header-main">
+
+    <a href="#" class="logo">
+      <img src="https://inspirephysics.com/wp-content/uploads/2025/05/logo-1.png" alt="Inspire Physics">
+    </a>
+
+    <form class="search-box" id="searchForm">
+      <input type="search" id="searchInput" placeholder="Search physics equipment..." aria-label="Search products">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+
+    <div class="header-actions">
+      <a href="#">♙ Login</a>
+      <a href="#">🛒 Cart (0)</a>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#featured">Products</a></li>
+        <li><a href="#topics">Shop by Topic</a></li>
+        <li><a href="#experiments">Experiments</a></li>
+        <li><a href="#schools">For Schools</a></li>
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#quote">Get a Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+</header>
+
+<!-- 01 HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+      <span class="eyebrow">Inspiring practical science</span>
+
+      <h1>Make Physics <span>Come Alive.</span></h1>
+
+      <p>
+        Discover intelligent, future-ready physics equipment
+        designed to make practical science engaging, simple
+        and accessible for every classroom.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#featured" class="btn">Explore Products →</a>
+        <a href="#quote" class="btn btn-outline">Request a Quote</a>
+      </div>
+
+      <div class="hero-points">
+        <span>UK based</span>
+        <span>Classroom focused</span>
+        <span>Expert support</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-image">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/06/insp-8-600x600.png" alt="Inspire Physics Ripple Tank">
+      </div>
+
+      <div class="hero-floating">
+        Practical science made simple
+        <small>Equipment that inspires learning</small>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 02 TRUST -->
+<div class="trust-strip">
+  <div class="container trust-grid">
+
+    <div class="trust-item">
+      <div class="trust-icon">✦</div>
+      <div><h4>UK Designed</h4><p>Thoughtful engineering</p></div>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">✓</div>
+      <div><h4>Quality Equipment</h4><p>Built for education</p></div>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">⌂</div>
+      <div><h4>UK Stock</h4><p>Local availability</p></div>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">♡</div>
+      <div><h4>Expert Support</h4><p>Help when you need it</p></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 03 FEATURED PRODUCTS -->
+<section class="section section-light" id="featured">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Our collection</span>
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-description">
+          Discover carefully selected physics equipment for engaging classroom demonstrations.
+        </p>
+      </div>
+      <a href="#" class="text-link">View all products →</a>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Electricity</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-300x300-1.png" alt="Power supply">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Power Supply 2–14V AC/DC 6A</h3>
+          <div class="product-price">£75.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Waves</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/06/insp-8-600x600.png" alt="Ripple tank">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Compact Ripple Tank Advanced</h3>
+          <div class="product-price">£119.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Electricity</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-3-600x600.png" alt="Van De Graaff generator">
+        </div>
+        <div class="product-content">
+          <h3>Van De Graaff Generator with Accessories</h3>
+          <div class="product-price">£174.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Optics</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/1-3-600x600.png" alt="Laser ray kit">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Laser Ray Kit</h3>
+          <div class="product-price">£177.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 04 WHY CHOOSE US -->
+<section class="section" id="why">
+  <div class="container why-grid">
+
+    <div class="why-visual">
+      <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-1.jpg" alt="Physics equipment for education">
+    </div>
+
+    <div>
+      <span class="eyebrow">The Inspire difference</span>
+      <h2 class="section-title">Equipment That Makes Learning Meaningful</h2>
+
+      <p class="section-description">
+        We believe practical science should be engaging, understandable and accessible.
+        Our equipment helps educators bring physics concepts into the classroom.
+      </p>
+
+      <div class="why-list">
+
+        <div class="why-item">
+          <div class="why-icon">✦</div>
+          <div>
+            <h3>Education-focused design</h3>
+            <p>Equipment selected with practical teaching and classroom needs in mind.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon">◎</div>
+          <div>
+            <h3>Practical learning</h3>
+            <p>Help students explore scientific principles through demonstrations and experiments.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon">✓</div>
+          <div>
+            <h3>Helpful support</h3>
+            <p>Get assistance when selecting equipment for your science department.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#quote" class="btn" style="margin-top:28px">Talk to Our Team →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- 05 TOPICS -->
+<section class="section section-light" id="topics">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Explore categories</span>
+        <h2 class="section-title">Shop by Physics Topic</h2>
+        <p class="section-description">Find the right equipment for your lessons and practical experiments.</p>
+      </div>
+      <a href="#" class="text-link">All categories →</a>
+    </div>
+
+    <div class="topic-grid">
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-1.jpg" alt="Light and optics"></div>
+        <div class="topic-content"><h3>Light & Optics</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-5.jpg" alt="Electricity"></div>
+        <div class="topic-content"><h3>Electricity</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-6.jpg" alt="Electronics"></div>
+        <div class="topic-content"><h3>Electronics</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-4.jpg" alt="Magnetism"></div>
+        <div class="topic-content"><h3>Magnetism</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-3.jpg" alt="Meters"></div>
+        <div class="topic-content"><h3>Meters</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-8.jpg" alt="Waves"></div>
+        <div class="topic-content"><h3>Waves & Oscillation</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-2.jpg" alt="Mechanics"></div>
+        <div class="topic-content"><h3>Mechanics</h3><span>Explore →</span></div>
+      </a>
+
+      <a href="#" class="topic-card">
+        <div class="topic-image"><img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-7.jpg" alt="Nuclear physics"></div>
+        <div class="topic-content"><h3>Nuclear Physics</h3><span>Explore →</span></div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- 06 FEATURED EXPERIMENTS -->
+<section class="section" id="experiments">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Discover practical science</span>
+        <h2 class="section-title">Explore Physics Experiments</h2>
+        <p class="section-description">Bring important scientific concepts to life through practical demonstrations.</p>
+      </div>
+      <a href="#resources" class="text-link">Explore resources →</a>
+    </div>
+
+    <div class="experiment-grid">
+
+      <article class="experiment-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-8.jpg" alt="Wave experiment">
+        <div class="experiment-content">
+          <span>Waves</span>
+          <h3>Understanding Wave Motion</h3>
+          <p>Explore wave behaviour, reflection and interference with practical demonstrations.</p>
+          <a href="#featured" class="text-link">Explore equipment →</a>
+        </div>
+      </article>
+
+      <article class="experiment-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-1.jpg" alt="Optics experiment">
+        <div class="experiment-content">
+          <span>Optics</span>
+          <h3>Light and Reflection</h3>
+          <p>Explore reflection, refraction and the behaviour of light using classroom equipment.</p>
+          <a href="#featured" class="text-link">Explore equipment →</a>
+        </div>
+      </article>
+
+      <article class="experiment-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-5.jpg" alt="Electricity experiment">
+        <div class="experiment-content">
+          <span>Electricity</span>
+          <h3>Understanding Electric Circuits</h3>
+          <p>Introduce circuit components and investigate electrical principles.</p>
+          <a href="#featured" class="text-link">Explore equipment →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 07 CURRICULUM -->
+<section class="section" id="curriculum">
+  <div class="container">
+
+    <div class="curriculum-box">
+      <span class="eyebrow">Education first</span>
+      <h2 class="section-title">Supporting UK Physics Curricula</h2>
+      <p>Explore practical equipment for teaching across major UK exam boards.</p>
+
+      <div class="curriculum-logos">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/12/aqa.webp" alt="AQA">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/12/ocr.webp" alt="OCR">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/12/edexcel.webp" alt="Edexcel">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 08 SCHOOLS -->
+<section class="section section-light" id="schools">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Solutions for education</span>
+        <h2 class="section-title">Supporting Every Learning Environment</h2>
+        <p class="section-description">Find practical physics equipment for your institution and teaching needs.</p>
+      </div>
+    </div>
+
+    <div class="school-grid">
+
+      <article class="school-card">
+        <div class="school-icon">🏫</div>
+        <h3>Secondary Schools</h3>
+        <p>Equipment for classroom demonstrations, GCSE practicals and physics lessons.</p>
+        <a href="#quote" class="text-link">Enquire now →</a>
+      </article>
+
+      <article class="school-card">
+        <div class="school-icon">🎓</div>
+        <h3>Colleges</h3>
+        <p>Practical learning equipment for advanced physics teaching and laboratory activities.</p>
+        <a href="#quote" class="text-link">Enquire now →</a>
+      </article>
+
+      <article class="school-card">
+        <div class="school-icon">🔬</div>
+        <h3>Science Departments</h3>
+        <p>Explore equipment options for building and improving your science department.</p>
+        <a href="#quote" class="text-link">Enquire now →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 09 BEST SELLERS -->
+<section class="section best-seller" id="bestsellers">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow" style="color:#8ed2f7">Popular choices</span>
+        <h2 class="section-title">Our Best Sellers</h2>
+        <p class="section-description">Explore popular equipment for practical physics teaching.</p>
+      </div>
+      <a href="#" class="text-link" style="color:#9bdcff">Shop all →</a>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Popular</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/06/insp-8-600x600.png" alt="Ripple tank">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Compact Ripple Tank</h3>
+          <div class="product-price">£119.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Popular</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-300x300-1.png" alt="Power supply">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Power Supply</h3>
+          <div class="product-price">£75.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Popular</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-3-600x600.png" alt="Van De Graaff generator">
+        </div>
+        <div class="product-content">
+          <h3>Van De Graaff Generator</h3>
+          <div class="product-price">£174.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">Popular</span>
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/1-3-600x600.png" alt="Laser ray kit">
+        </div>
+        <div class="product-content">
+          <h3>Inspire Laser Ray Kit</h3>
+          <div class="product-price">£177.00</div>
+          <a href="#" class="btn">View Product →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 10 VIDEO DEMONSTRATIONS -->
+<section class="section" id="videos">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Watch and learn</span>
+        <h2 class="section-title">Product Video Demonstrations</h2>
+        <p class="section-description">See how physics equipment can support practical classroom learning.</p>
+      </div>
+    </div>
+
+    <div class="video-grid">
+
+      <div class="video-main">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/06/insp-8-600x600.png" alt="Physics product demonstration">
+        <div class="video-overlay">
+          <button class="play-button" type="button" data-video="https://www.youtube.com/embed/REPLACE_WITH_VIDEO_ID" aria-label="Play video">▶</button>
+        </div>
+      </div>
+
+      <div class="video-side">
+
+        <div class="video-small">
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-300x300-1.png" alt="Power supply">
+          <div>
+            <h3>Power Supply Demonstration</h3>
+            <p>Product walkthrough</p>
+          </div>
+        </div>
+
+        <div class="video-small">
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/1-3-600x600.png" alt="Optics equipment">
+          <div>
+            <h3>Optics Equipment Overview</h3>
+            <p>Explore practical equipment</p>
+          </div>
+        </div>
+
+        <div class="video-small">
+          <img src="https://inspirephysics.com/wp-content/uploads/2025/05/insp-3-600x600.png" alt="Physics generator">
+          <div>
+            <h3>Physics Classroom Equipment</h3>
+            <p>Equipment introduction</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 11 ORDERING -->
+<section class="section how">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow" style="color:#91d7fb">Simple process</span>
+        <h2 class="section-title">Ordering Made Easy</h2>
+        <p class="section-description">A straightforward process for schools and educational institutions.</p>
+      </div>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Explore Equipment</h3>
+        <p>Browse by subject, topic or curriculum to find suitable equipment.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Request a Quote</h3>
+        <p>Share your requirements and request a quotation for your institution.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Complete Your Order</h3>
+        <p>Finalise your purchase and get support with your equipment requirements.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 12 CLASSROOM IMPACT -->
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Inspiring classrooms</span>
+        <h2 class="section-title">Practical Learning in Action</h2>
+        <p class="section-description">Showcase real classroom installations, school projects and customer experiences.</p>
+      </div>
+    </div>
+
+    <div class="impact-grid">
+
+      <article class="impact-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-1.jpg" alt="Optics classroom equipment">
+        <div>
+          <h3>Optics Demonstrations</h3>
+          <p>Equipment for exploring light and optical principles.</p>
+        </div>
+      </article>
+
+      <article class="impact-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-5.jpg" alt="Electricity classroom equipment">
+        <div>
+          <h3>Electricity Practical Learning</h3>
+          <p>Support practical circuit investigations.</p>
+        </div>
+      </article>
+
+      <article class="impact-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-8.jpg" alt="Wave practical equipment">
+        <div>
+          <h3>Wave Experiments</h3>
+          <p>Help students understand wave behaviour.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 13 TESTIMONIALS -->
+<section class="section section-light">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Customer experiences</span>
+        <h2 class="section-title">What Educators Say</h2>
+        <p class="section-description">Feedback from teachers and technicians using our equipment.</p>
+      </div>
+    </div>
+
+    <div class="review-grid">
+
+      <article class="review featured">
+        <div class="stars">★★★★★</div>
+        <p>We had the ripple tank out during the Physics CPD session. Our KS5 Physics coordinator is really impressed with the kit.</p>
+        <h4>Miss W. Taylor</h4>
+        <small>Senior Science Technician, Crompton House C of E School</small>
+      </article>
+
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>Replace this section with a verified customer testimonial describing their experience with Inspire Physics products.</p>
+        <h4>Customer testimonial</h4>
+        <small>Verified customer details to be added</small>
+      </article>
+
+      <article class="review">
+        <div class="stars">★★★★★</div>
+        <p>Replace this section with verified feedback about product quality, ordering or customer support.</p>
+        <h4>Customer testimonial</h4>
+        <small>Verified customer details to be added</small>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 14 RESOURCES -->
+<section class="section" id="resources">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Teaching support</span>
+        <h2 class="section-title">Free Learning Resources</h2>
+        <p class="section-description">Useful information to help teachers plan practical physics lessons.</p>
+      </div>
+    </div>
+
+    <div class="resource-grid">
+
+      <article class="resource-card">
+        <div class="resource-icon">📘</div>
+        <h3>Product Catalogue</h3>
+        <p>Explore the Inspire Physics product collection.</p>
+        <a href="https://inspirephysics.com/wp-content/uploads/2025/12/Inspire-Catalogue-2025-Final_.pdf" target="_blank" rel="noopener" class="text-link">View Catalogue →</a>
+      </article>
+
+      <article class="resource-card">
+        <div class="resource-icon">🔬</div>
+        <h3>Practical Experiment Guides</h3>
+        <p>Make practical science easier to explore and understand.</p>
+        <a href="#experiments" class="text-link">Explore Experiments →</a>
+      </article>
+
+      <article class="resource-card">
+        <div class="resource-icon">🎥</div>
+        <h3>Product Demonstrations</h3>
+        <p>Learn about equipment through product demonstrations.</p>
+        <a href="#videos" class="text-link">Watch Videos →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 15 LATEST NEWS -->
+<section class="section section-light" id="latest">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">From Inspire Physics</span>
+        <h2 class="section-title">Latest News & Updates</h2>
+        <p class="section-description">Discover company news, practical ideas and educational updates.</p>
+      </div>
+      <a href="#" class="text-link">View all news →</a>
+    </div>
+
+    <div class="article-grid">
+
+      <article class="article-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-8.jpg" alt="Wave demonstrations">
+        <div class="article-content">
+          <span>Education</span>
+          <h3>Exploring Wave Motion in the Classroom</h3>
+          <p>Discover ways to introduce waves through practical equipment.</p>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-1.jpg" alt="Optics demonstrations">
+        <div class="article-content">
+          <span>Practical Science</span>
+          <h3>Making Optics More Interactive</h3>
+          <p>Explore the importance of practical demonstrations in physics.</p>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <img src="https://inspirephysics.com/wp-content/uploads/2025/08/cat_img-5.jpg" alt="Electricity experiments">
+        <div class="article-content">
+          <span>Company News</span>
+          <h3>Discover Our Physics Equipment Range</h3>
+          <p>Explore products for modern science classrooms.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 16 FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+
+    <div class="section-heading center">
+      <div>
+        <span class="eyebrow">Need assistance?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-description">Answers to common questions about our equipment and ordering.</p>
+      </div>
+    </div>
+
+    <div class="faq">
+
+      <details>
+        <summary>Can schools order using a purchase order?</summary>
+        <p>Schools can contact our team to discuss quotations and purchase order arrangements, subject to the applicable purchasing terms.</p>
+      </details>
+
+      <details>
+        <summary>Do your products support UK exam boards?</summary>
+        <p>Our equipment supports practical physics teaching across UK curricula. Contact us for help matching products to your requirements.</p>
+      </details>
+
+      <details>
+        <summary>Can we request a product demonstration?</summary>
+        <p>Contact our team to discuss available product demonstrations and equipment guidance.</p>
+      </details>
+
+      <details>
+        <summary>Where can I find your product catalogue?</summary>
+        <p>You can access the catalogue through the Free Learning Resources section of this website.</p>
+      </details>
+
+      <details>
+        <summary>How can I get help choosing equipment?</summary>
+        <p>Send us an enquiry with your subject, curriculum and equipment requirements. Our team can help you identify suitable options.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- 17 REQUEST A QUOTE -->
+<section class="section quote-section" id="quote">
+  <div class="container quote-grid">
+
+    <div class="quote-info">
+      <span class="eyebrow">Let's plan your requirements</span>
+
+      <h2>Request a School Equipment Quote</h2>
+
+      <p>
+        Planning a new physics laboratory or upgrading your classroom?
+        Tell us what you need and our team can help you explore suitable equipment.
+      </p>
+
+      <div class="quote-contact">
+        <span>☎ +44-7380317120</span>
+        <span>✉ info@inspirephysics.com</span>
+        <span>UK-based customer support</span>
+      </div>
+    </div>
+
+    <form class="quote-form" id="quoteForm">
+
+      <div class="form-grid">
+
+        <div class="form-field">
+          <label for="fullName">Full Name *</label>
+          <input id="fullName" name="name" required placeholder="Your name">
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email Address *</label>
+          <input id="email" name="email" type="email" required placeholder="Your email">
+        </div>
+
+        <div class="form-field">
+          <label for="school">School / Institution *</label>
+          <input id="school" name="school" required placeholder="Institution name">
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Phone number">
+        </div>
+
+        <div class="form-field full">
+          <label for="interest">Equipment Interest</label>
+          <select id="interest" name="interest">
+            <option value="">Select a category</option>
+            <option>Mechanics</option>
+            <option>Electricity</option>
+            <option>Magnetism</option>
+            <option>Optics</option>
+            <option>Waves</option>
+            <option>Multiple categories</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-field full">
+          <label for="message">Your Requirements *</label>
+          <textarea id="message" name="message" required placeholder="Tell us about your equipment requirements..."></textarea>
+        </div>
+
+      </div>
+
+      <button type="submit" class="btn">Submit Enquiry →</button>
+
+      <p class="form-note">
+        This demonstration form needs a backend or form service connection before it can deliver enquiries.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- 18 CTA -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+
+    <div class="cta-box">
+      <div>
+        <h2>Let's Make Physics More Practical.</h2>
+        <p>Find the right equipment for your classroom with Inspire Physics.</p>
+      </div>
+
+      <a href="#quote" class="btn">Talk to Our Team →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <img class="footer-logo" src="https://inspirephysics.com/wp-content/uploads/2025/05/logo-1.png" alt="Inspire Physics">
+        <p>Intelligent, future-ready physics equipment for schools, colleges and science departments.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#featured">Products</a></li>
+          <li><a href="#experiments">Experiments</a></li>
+          <li><a href="#schools">For Schools</a></li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#topics">Mechanics</a></li>
+          <li><a href="#topics">Electricity</a></li>
+          <li><a href="#topics">Magnetism</a></li>
+          <li><a href="#topics">Optics</a></li>
+          <li><a href="#topics">Waves</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact Us</h3>
+        <ul>
+          <li>+44-7380317120</li>
+          <li>info@inspirephysics.com</li>
+          <li>Unit A7 Britannia Mill, Barley Holme Road, Rossendale, Lancashire BB4 8AX, UK</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Inspire Physics Ltd. All Rights Reserved.</span>
+      <span>
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms & Conditions</a>
+      </span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById('menuToggle');
+const navbar = document.getElementById('navbar');
+
+menuToggle.addEventListener('click', function() {
+  navbar.classList.toggle('open');
+
+  const isOpen = navbar.classList.contains('open');
+
+  menuToggle.textContent = isOpen ? '✕' : '☰';
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navbar.classList.remove('open');
+    menuToggle.textContent = '☰';
+    menuToggle.setAttribute('aria-label', 'Open navigation');
+  });
+});
+
+// PRODUCT SEARCH
+
+document.getElementById('searchForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const searchValue = document.getElementById('searchInput').value.trim();
+
+  if (!searchValue) return;
+
+  window.location.href =
+    'https://inspirephysics.com/?s=' + encodeURIComponent(searchValue);
+});
+
+// VIDEO BUTTON
+
+document.querySelectorAll('[data-video]').forEach(button => {
+  button.addEventListener('click', function() {
+    const videoUrl = this.dataset.video;
+
+    if (videoUrl.includes('REPLACE_WITH_VIDEO_ID')) {
+      alert('Please add your actual YouTube video ID in the HTML first.');
+      return;
+    }
+
+    window.open(videoUrl, '_blank', 'noopener');
+  });
+});
+
+// QUOTE FORM DEMO
+
+document.getElementById('quoteForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const formData = new FormData(this);
+
+  const name = formData.get('name');
+  const email = formData.get('email');
+
+  const subject = encodeURIComponent('Website Quote Enquiry');
+  const body = encodeURIComponent(
+    'Name: ' + name + '\n' +
+    'Email: ' + email + '\n' +
+    'School: ' + formData.get('school') + '\n' +
+    'Phone: ' + formData.get('phone') + '\n' +
+    'Equipment: ' + formData.get('interest') + '\n' +
+    'Requirements: ' + formData.get('message')
+  );
+
+  window.location.href =
+    'mailto:info@inspirephysics.com?subject=' + subject + '&body=' + body;
+});
+
+</script>
+
+</body>
+</html>
